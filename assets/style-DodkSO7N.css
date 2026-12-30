@@ -10,3 +10,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream,#e8dcc6);outl
 .case-thumbs button{scroll-snap-align:start}
 .case-thumbs img{pointer-events:none;-webkit-user-drag:none}
 @media (max-width:760px){.case-scrim{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}}
+
+/* Mobile case panel: whole card scrolls so meta rows are never clipped */
+@keyframes case-in{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:none}}
+.case-panel{animation:case-in .38s cubic-bezier(.22,1,.36,1)}
+@media (max-width:760px){
+.case{padding:14px}
+.case-panel{display:flex;flex-direction:column;height:auto;max-height:calc(100svh - 28px);overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior:contain}
+.case-media{flex:none;max-height:44svh}
+.case-media>img{min-height:0}
+.case-side{flex:none;overflow:visible;padding:20px 22px 30px}
+.case-spacer{display:none}
+.case-nav{margin-top:26px;padding-top:0}
+}
