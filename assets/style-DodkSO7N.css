@@ -27,3 +27,15 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream,#e8dcc6);outl
 /* Single designs heading */
 .pieces-head{margin-top:clamp(72px,9vw,120px);margin-bottom:0}
 .pieces-head+.pieces-grid{margin-top:clamp(36px,5vw,56px)}
+
+/* Premium minimal viewer cards */
+.pmodal-box,.case-panel{border-radius:28px;background:linear-gradient(160deg,#171613,#0e0e0d 55%);border:1px solid rgba(240,230,214,.13);box-shadow:0 40px 90px rgba(0,0,0,.65),inset 0 1px 0 rgba(255,250,238,.08)}
+.pmodal-media{background:transparent;padding:52px 22px 6px}
+.pmodal-media img{border-radius:18px;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.pmodal-bar{border-top:0;background:transparent;padding:16px 24px 24px}
+.pmodal-box>.case-close{position:absolute;top:14px;left:14px;z-index:3;background:rgba(255,250,238,.06);border:1px solid rgba(240,230,214,.14);backdrop-filter:blur(8px)}
+.case-media{background:transparent}
+.case-media>img{border-radius:18px}
+.case-thumbs{background:transparent;border-top:0}
+.case-side{background:transparent}
+@media (max-width:760px){.pmodal{padding:16px}.pmodal-box{border-radius:24px}.pmodal-media{padding:50px 16px 4px}.pmodal-media img{max-width:calc(100vw - 64px)}.pmodal-bar{padding:14px 20px 20px}}
