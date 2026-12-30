@@ -39,3 +39,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream,#e8dcc6);outl
 .case-thumbs{background:transparent;border-top:0}
 .case-side{background:transparent}
 @media (max-width:760px){.pmodal{padding:16px}.pmodal-box{border-radius:24px}.pmodal-media{padding:50px 16px 4px}.pmodal-media img{max-width:calc(100vw - 64px)}.pmodal-bar{padding:14px 20px 20px}}
+
+/* Campaign image fills the card, no black side bars */
+.case-media{padding:0}
+.case-media>img{width:100%;height:100%;object-fit:cover;border-radius:0}
+@media (max-width:760px){.case-media{height:52svh;max-height:52svh}.case-media>img{flex:1;min-height:0}}
