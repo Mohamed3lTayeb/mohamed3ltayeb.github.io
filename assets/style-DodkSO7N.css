@@ -23,3 +23,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream,#e8dcc6);outl
 .case-spacer{display:none}
 .case-nav{margin-top:26px;padding-top:0}
 }
+
+/* Single designs heading */
+.pieces-head{margin-top:clamp(72px,9vw,120px);margin-bottom:0}
+.pieces-head+.pieces-grid{margin-top:clamp(36px,5vw,56px)}
