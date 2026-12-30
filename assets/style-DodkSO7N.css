@@ -44,3 +44,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream,#e8dcc6);outl
 .case-media{padding:0}
 .case-media>img{width:100%;height:100%;object-fit:cover;border-radius:0}
 @media (max-width:760px){.case-media{height:52svh;max-height:52svh}.case-media>img{flex:1;min-height:0}}
+
+/* Campaign image keeps its natural ratio, full width, never cropped */
+.case-media>img{width:100%;height:auto;object-fit:contain;flex:none}
+@media (max-width:760px){.case-media{height:auto;max-height:none}.case-media>img{height:auto;max-height:none}}
+@media (min-width:761px){.case-media{overflow-y:auto}.case-media>img{max-height:none}}
