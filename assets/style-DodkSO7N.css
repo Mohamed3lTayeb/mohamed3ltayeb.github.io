@@ -150,3 +150,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream,#e8dcc6);outl
   .hero-tag{font-size:1rem}
   .hero-role{font-size:13px}
 }
+
+/* Larger portrait on mobile */
+@media(max-width:860px){
+  .hero-photo{height:54svh}
+  .hero-photo img{transform:scale(1.18);transform-origin:center bottom}
+}
