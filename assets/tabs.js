@@ -106,7 +106,7 @@ function copyFix(){
   c.querySelectorAll("h2,h3,p").forEach(function(el){
     var t=(el.textContent||"").trim();
     if(t.indexOf("Send me what you are launching")>-1)el.textContent="Have a project in mind?";
-    if(t==="I will tell you what I would do and what it costs")el.textContent="Tell me about your restaurant or cafe and what you need. I will reply with what I can do and what it costs.";
+    if(t==="I will tell you what I would do and what it costs")el.textContent="Tell me what you need: social posts, reels, or video editing. I will reply with what I can do and what it costs.";
   });
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",copyFix);else copyFix();
