@@ -55,3 +55,16 @@ function clean(){
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",clean);else clean();
 })();
+(function(){
+function group(){
+  var c=document.getElementById("contact"),s=document.getElementById("social-links");
+  if(!c||!s){setTimeout(group,300);return;}
+  c.querySelectorAll("p,span,div,li").forEach(function(el){
+    if(el.children.length===0&&(el.textContent||"").trim()==="Asyut, Egypt"){
+      el.style.marginTop="26px";el.style.fontSize="13.5px";el.style.opacity=".75";
+      s.parentNode.insertBefore(el,s.nextSibling);
+    }
+  });
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",group);else group();
+})();
