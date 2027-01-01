@@ -118,3 +118,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream,#e8dcc6);outl
 @keyframes availPulse{0%{box-shadow:0 0 0 0 rgba(74,222,128,.45)}70%{box-shadow:0 0 0 8px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
 .hero-tag{margin:10px 0 0;font-size:clamp(1.05rem,2.4vw,1.3rem);color:var(--cream);letter-spacing:-.01em}
 @media(max-width:640px){.hero-top-place{display:none}.hero-top{justify-content:flex-start}}
+
+/* Hero nav words + tighter top spacing */
+.hero-nav{display:flex;gap:24px}
+.hero-nav a{color:var(--muted);text-decoration:none;font-size:14px;transition:color .3s}
+.hero-nav a:hover{color:var(--text)}
+@media(max-width:860px){
+  .hero{padding-top:14px}
+  .hero-top{padding-top:8px;justify-content:space-between}
+  .hero-photo{height:44svh}
+  .avail{padding:6px 12px;font-size:12.5px}
+  .hero-nav{gap:16px}
+  .hero-nav a{font-size:13.5px}
+}
