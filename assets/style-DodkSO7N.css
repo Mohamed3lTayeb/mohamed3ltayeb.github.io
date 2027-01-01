@@ -70,3 +70,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream,#e8dcc6);outl
 .craft-row h3{font-size:1.25rem}
 .craft-row p{font-size:15px}
 @media(max-width:900px){.craft{grid-template-columns:1fr}.craft-row{padding:24px 20px}.craft-row:hover{padding-left:20px}}
+
+/* Tighter spacing */
+.work-list{gap:clamp(40px,5vw,64px)}
+.section{padding:48px 0}
+.pieces-head{margin-top:clamp(44px,6vw,72px)}
