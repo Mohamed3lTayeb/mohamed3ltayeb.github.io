@@ -62,3 +62,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream,#e8dcc6);outl
 /* Minimal background: no texture, one base color with soft blurred light */
 .bg-grain,.bg-grain-2{display:none!important}
 .bg-glow{background:radial-gradient(60% 45% at 75% 8%,rgba(232,220,198,.10),rgba(232,220,198,0) 70%),radial-gradient(50% 40% at 12% 85%,rgba(232,220,198,.06),rgba(232,220,198,0) 70%),var(--base)!important}
+
+/* Services as glass cards */
+.craft{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;border-top:none}
+.craft-row{display:flex;flex-direction:column;gap:12px;padding:28px 24px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 18px 40px rgba(0,0,0,.35);transition:transform .5s var(--ease),border-color .5s ease,background .5s ease}
+.craft-row:hover{background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.03));border-color:var(--line-2);transform:translateY(-4px);padding-left:24px}
+.craft-row h3{font-size:1.25rem}
+.craft-row p{font-size:15px}
+@media(max-width:900px){.craft{grid-template-columns:1fr}.craft-row{padding:24px 20px}.craft-row:hover{padding-left:20px}}
