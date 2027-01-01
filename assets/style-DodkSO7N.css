@@ -88,3 +88,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream,#e8dcc6);outl
 .reel-play{position:absolute;inset:0;margin:auto;width:54px;height:54px;border-radius:50%;background:rgba(7,7,7,.55);backdrop-filter:blur(6px);border:1px solid rgba(232,220,198,.5)}
 .reel-play::after{content:"";position:absolute;top:50%;left:54%;transform:translate(-50%,-50%);border-left:14px solid var(--cream);border-top:9px solid transparent;border-bottom:9px solid transparent}
 @media(max-width:640px){.reels-grid{grid-template-columns:repeat(2,1fr)}.work-tabs{padding-top:40px}}
+
+/* Tabs fit one row on mobile, clear sticky header */
+.work-tabs{scroll-margin-top:110px}
+@media(max-width:640px){.wt-btn{font-size:13.5px;padding:9px 15px}.work-tabs{gap:8px;flex-wrap:nowrap}}
