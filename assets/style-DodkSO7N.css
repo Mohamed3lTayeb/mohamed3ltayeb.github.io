@@ -95,3 +95,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream,#e8dcc6);outl
 
 /* Active tab label must stay dark on cream */
 .wt-btn.wt-active{color:#0A0A0A!important;-webkit-text-fill-color:#0A0A0A}
+
+/* Remove top nav bar; tabs become sticky glass bar */
+.nav{display:none!important}
+.work-tabs{position:sticky;top:12px;z-index:60;justify-content:center;padding:10px;margin-top:48px;margin-bottom:0;border:1px solid var(--line);border-radius:999px;background:rgba(10,10,10,.55);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);box-shadow:0 16px 40px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08);width:fit-content;max-width:calc(100vw - 32px);margin-left:auto;margin-right:auto;transition:all .5s var(--ease);scroll-margin-top:90px}
+@media(max-width:640px){.work-tabs{top:10px;padding:8px;margin-top:36px}}
