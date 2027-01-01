@@ -42,3 +42,16 @@ function addLinks(){
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",addLinks);else addLinks();
 })();
+(function(){
+function clean(){
+  var c=document.getElementById("contact");if(!c){setTimeout(clean,300);return;}
+  c.querySelectorAll("a").forEach(function(a){
+    if(a.closest("#social-links"))return;
+    var t=(a.textContent||"").trim();
+    if(t==="WhatsApp"||/^01\d{9}$/.test(t.replace(/\s/g,""))){
+      var row=a.closest("li")||a.parentElement;if(row)row.style.display="none";
+    }
+  });
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",clean);else clean();
+})();
