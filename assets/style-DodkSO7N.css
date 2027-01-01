@@ -196,3 +196,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream,#e8dcc6);outl
 /* Highlight sweeps only when scrolled into view, then stays */
 .mark-live{background-size:0% 1.02em;color:#8A8478;animation:none}
 .mark-live.inview{animation:markSweep 1.1s ease both}
+
+/* Slower visible sweep */
+.mark-live.inview{animation-duration:1.7s}
