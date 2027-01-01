@@ -93,9 +93,23 @@ function tidy(){
   });
   var c=document.getElementById("contact");
   if(c)c.querySelectorAll("a").forEach(function(a){
-    if(!a.closest("#social-links")&&(a.textContent||"").trim()==="Contact")a.remove();
+    
   });
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",tidy);else tidy();
 setTimeout(tidy,800);
+})();
+
+(function(){
+function restoreContact(){
+  var c=document.getElementById("contact");if(!c){setTimeout(restoreContact,300);return;}
+  if(document.getElementById("contact-pill"))return;
+  var a=document.createElement("a");a.id="contact-pill";a.className="contact-pill";
+  a.href="https://wa.me/201226126723";a.target="_blank";a.rel="noopener";a.textContent="Contact";
+  var email=c.querySelector('a[href^="mailto:"]');
+  if(email){var row=email.closest("li")||email.parentElement;row.parentNode.insertBefore(a,row);}
+  else c.appendChild(a);
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",restoreContact);else restoreContact();
+setTimeout(restoreContact,800);
 })();
