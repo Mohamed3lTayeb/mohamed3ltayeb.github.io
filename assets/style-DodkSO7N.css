@@ -92,3 +92,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream,#e8dcc6);outl
 /* Tabs fit one row on mobile, clear sticky header */
 .work-tabs{scroll-margin-top:110px}
 @media(max-width:640px){.wt-btn{font-size:13.5px;padding:9px 15px}.work-tabs{gap:8px;flex-wrap:nowrap}}
+
+/* Active tab label must stay dark on cream */
+.wt-btn.wt-active{color:#0A0A0A!important;-webkit-text-fill-color:#0A0A0A}
