@@ -100,3 +100,15 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 setTimeout(tidy,800);
 })();
 
+(function(){
+function copyFix(){
+  var c=document.getElementById("contact");if(!c){setTimeout(copyFix,300);return;}
+  c.querySelectorAll("h2,h3,p").forEach(function(el){
+    var t=(el.textContent||"").trim();
+    if(t.indexOf("Send me what you are launching")>-1)el.textContent="Have a project in mind?";
+    if(t==="I will tell you what I would do and what it costs")el.textContent="Tell me about your restaurant or cafe and what you need. I will reply with what I can do and what it costs.";
+  });
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",copyFix);else copyFix();
+setTimeout(copyFix,800);
+})();
