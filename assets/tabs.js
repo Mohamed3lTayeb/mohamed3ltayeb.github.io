@@ -29,3 +29,6 @@ function init(){
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
 })();
+document.addEventListener("click",function(e){
+  if(e.detail===1){var s=window.getSelection();if(s&&!s.isCollapsed)s.removeAllRanges();}
+});
