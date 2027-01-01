@@ -112,3 +112,12 @@ function copyFix(){
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",copyFix);else copyFix();
 setTimeout(copyFix,800);
 })();
+(function(){
+function aboutFix(){
+  var n=document.querySelector(".craft-note");
+  if(!n){setTimeout(aboutFix,300);return;}
+  n.textContent="I'm Mohamed, a designer and video editor from Egypt. I make social posts and reels, mostly for restaurants and cafes, and I edit long videos too: documentaries, explainers, and educational content. I study Computers and Information at Assiut University.";
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",aboutFix);else aboutFix();
+setTimeout(aboutFix,800);
+})();
