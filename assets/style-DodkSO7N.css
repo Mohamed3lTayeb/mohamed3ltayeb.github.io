@@ -189,3 +189,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream,#e8dcc6);outl
 /* Animated highlight on core offer */
 .mark-live{animation:markSweep 1.1s ease .3s backwards}
 @keyframes markSweep{from{background-size:0% 1.02em;color:#8A8478}to{background-size:100% 1.02em;color:#070707}}
+
+/* Highlight stays after sweep */
+.mark-live{background-size:100% 1.02em;color:#070707;animation:markSweep 1.1s ease .3s both}
