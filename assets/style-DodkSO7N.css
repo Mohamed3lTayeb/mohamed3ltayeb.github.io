@@ -171,3 +171,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream,#e8dcc6);outl
   .hero-photo img{animation:photoFadeMobile 1.2s ease backwards}
 }
 @keyframes photoFadeMobile{from{opacity:0}to{opacity:1}}
+
+/* Top nav overlays hero: no layout shift on load */
+.hero{position:relative}
+.hero-top{position:absolute;top:0;left:0;right:0;z-index:5;padding-top:22px}
+@media(max-width:860px){.hero{padding-top:52px}.hero-top{padding-top:18px}}
