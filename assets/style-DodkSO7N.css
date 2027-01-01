@@ -136,3 +136,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream,#e8dcc6);outl
 .hero-top{justify-content:center}
 .hero-nav{justify-content:center}
 @media(max-width:860px){.hero-top{justify-content:center}}
+
+/* Tighten hero-to-work gap */
+@media(max-width:860px){
+  .hero{min-height:auto;padding-bottom:8px}
+  .hero-place{margin:22px 18px 8px}
+}
