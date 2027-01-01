@@ -68,3 +68,19 @@ function group(){
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",group);else group();
 })();
+(function(){
+function heroTop(){
+  var h=document.querySelector(".hero");if(!h){setTimeout(heroTop,300);return;}
+  if(document.getElementById("hero-top"))return;
+  var d=document.createElement("div");d.id="hero-top";d.className="hero-top wrap";
+  d.innerHTML='<span class="avail"><span class="avail-dot"></span>Available for freelance work</span><span class="hero-top-place">Asyut, Egypt</span>';
+  h.insertBefore(d,h.firstChild);
+  var h1=h.querySelector("h1");
+  if(h1&&!document.getElementById("hero-tag")){
+    var t=document.createElement("p");t.id="hero-tag";t.className="hero-tag";
+    t.textContent="Social design and video for food brands";
+    h1.parentNode.insertBefore(t,h1.nextSibling);
+  }
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",heroTop);else heroTop();
+})();
