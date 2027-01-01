@@ -19,7 +19,7 @@ function init(){
     var btn=e.target.closest(".wt-btn");if(!btn)return;
     bar.querySelectorAll(".wt-btn").forEach(function(b){b.classList.toggle("wt-active",b===btn);});
     Object.keys(panels).forEach(function(k){panels[k].style.display=(k===btn.dataset.tab)?"":"none";});
-    window.scrollTo({top:Math.max(0,bar.offsetTop-84),behavior:"smooth"});
+    requestAnimationFrame(function(){var y=panels[btn.dataset.tab].getBoundingClientRect().top+window.scrollY-96;window.scrollTo({top:Math.max(0,y),behavior:"smooth"});});
   });
   sec.addEventListener("click",function(e){
     var card=e.target.closest(".reel-card");if(!card||card.dataset.playing)return;
