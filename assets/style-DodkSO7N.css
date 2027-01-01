@@ -176,3 +176,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream,#e8dcc6);outl
 .hero{position:relative}
 .hero-top{position:absolute;top:0;left:0;right:0;z-index:5;padding-top:22px}
 @media(max-width:860px){.hero{padding-top:52px}.hero-top{padding-top:18px}}
+
+/* Desktop hero vertical balance */
+@media(min-width:861px){
+  .hero{padding-top:64px;justify-content:center}
+}

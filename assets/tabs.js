@@ -85,3 +85,17 @@ function heroTop(){
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",heroTop);else heroTop();
 })();
+
+(function(){
+function tidy(){
+  document.querySelectorAll("footer *").forEach(function(el){
+    if(el.children.length===0&&el.textContent.indexOf("©2027Mohamed")>-1)el.textContent=el.textContent.replace("©2027Mohamed","© 2027 Mohamed");
+  });
+  var c=document.getElementById("contact");
+  if(c)c.querySelectorAll("a").forEach(function(a){
+    if(!a.closest("#social-links")&&(a.textContent||"").trim()==="Contact")a.remove();
+  });
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",tidy);else tidy();
+setTimeout(tidy,800);
+})();
