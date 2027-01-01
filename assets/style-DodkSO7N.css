@@ -58,3 +58,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream,#e8dcc6);outl
 .case-thumbs::-webkit-scrollbar{display:none}
 .case-thumbs button{width:46px;height:46px;border-radius:10px}
 }
+
+/* Minimal background: no texture, one base color with soft blurred light */
+.bg-grain,.bg-grain-2{display:none!important}
+.bg-glow{background:radial-gradient(60% 45% at 75% 8%,rgba(232,220,198,.10),rgba(232,220,198,0) 70%),radial-gradient(50% 40% at 12% 85%,rgba(232,220,198,.06),rgba(232,220,198,0) 70%),var(--base)!important}
