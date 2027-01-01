@@ -121,3 +121,17 @@ function aboutFix(){
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",aboutFix);else aboutFix();
 setTimeout(aboutFix,800);
 })();
+
+(function(){
+function watchMark(){
+  var m=document.querySelector(".mark-live");
+  if(!m){setTimeout(watchMark,300);return;}
+  if(!("IntersectionObserver" in window)){m.classList.add("inview");return;}
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){m.classList.add("inview");io.disconnect();}});
+  },{threshold:.6});
+  io.observe(m);
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",watchMark);else watchMark();
+setTimeout(watchMark,900);
+})();
