@@ -105,3 +105,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream,#e8dcc6);outl
 .social-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
 .social-links a{color:var(--text);text-decoration:none;font-size:15px;border:1px solid var(--line);border-radius:999px;padding:10px 22px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:all .4s var(--ease)}
 .social-links a:hover{border-color:var(--line-2);transform:translateY(-2px)}
+
+/* Social links: quiet text row, minimal */
+.social-links{gap:26px;margin-top:22px}
+.social-links a{font-size:14px;padding:0;border:none;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;color:var(--muted);border-bottom:1px solid var(--line);border-radius:0;padding-bottom:3px}
+.social-links a:hover{color:var(--text);border-color:var(--cream);transform:none}

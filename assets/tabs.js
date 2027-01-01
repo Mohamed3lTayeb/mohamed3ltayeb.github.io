@@ -37,7 +37,7 @@ function addLinks(){
   var c=document.getElementById("contact");if(!c){setTimeout(addLinks,300);return;}
   if(document.getElementById("social-links"))return;
   var d=document.createElement("div");d.id="social-links";d.className="social-links";
-  d.innerHTML='<a href="https://www.linkedin.com/in/mohamedeltayeb-work/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.behance.net/mohamedeltayeb15" target="_blank" rel="noopener">Behance</a>';
+  d.innerHTML='<a href="https://wa.me/201226126723" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.linkedin.com/in/mohamedeltayeb-work/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.behance.net/mohamedeltayeb15" target="_blank" rel="noopener">Behance</a>';
   var wrap=c.querySelector(".wrap")||c;wrap.appendChild(d);
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",addLinks);else addLinks();
