@@ -73,7 +73,7 @@ function heroTop(){
   var h=document.querySelector(".hero");if(!h){setTimeout(heroTop,300);return;}
   if(document.getElementById("hero-top"))return;
   var d=document.createElement("div");d.id="hero-top";d.className="hero-top wrap";
-  d.innerHTML='<span class="avail"><span class="avail-dot"></span>Available for freelance work</span><nav class="hero-nav"><a href="#work-tabs">Work</a><a href="#craft">Services</a><a href="#contact">Contact</a></nav>';
+  d.innerHTML='<nav class="hero-nav"><a href="#work-tabs">Work</a><a href="#craft">Services</a><a href="#contact">Contact</a></nav>';
   h.insertBefore(d,h.firstChild);
   var h1=h.querySelector("h1");
   if(h1&&!document.getElementById("hero-tag")){

@@ -131,3 +131,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cream,#e8dcc6);outl
   .hero-nav{gap:16px}
   .hero-nav a{font-size:13.5px}
 }
+
+/* Centered top nav, no availability badge */
+.hero-top{justify-content:center}
+.hero-nav{justify-content:center}
+@media(max-width:860px){.hero-top{justify-content:center}}
